@@ -1,0 +1,2 @@
+salario = float(input('qual o salario do funcionario? R$ '))
+print('Um funcionario que ganhava R${:.2f}, com o aumento de 15% , passa a receber agora R${:.2f} '.format( salario, salario + (salario * 15 / 100)))

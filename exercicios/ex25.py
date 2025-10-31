@@ -1,0 +1,6 @@
+nome= str(input('Digite o seu nomne completo: ')).strip()
+print('Analisando seu nome ...')
+print(' Seu nome em letras maiusculas é {}'.format(nome.upper()))
+print(' Seu nome em letras minusculas é {}'.format(nome.lower()))
+print(' Seu nome tem ao todo {} letras'.format(len(nome)))
+print('Seu primneiro nome tem {} letras'.format(nome.find(' ')))
